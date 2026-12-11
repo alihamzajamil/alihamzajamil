@@ -1,58 +1,61 @@
-<p align="center">
-  <img src="assets/banner.jpg" alt="Ali Hamza beside an illuminated teal waveform" width="840">
+<p>
+  <img src="assets/banner.jpg" alt="Ali Hamza, full-stack AI engineer and data analyst" width="840">
 </p>
 
-<h1 align="center">Full-stack AI engineer &amp; data analyst</h1>
-
-<p align="center">
-  I build AI agents and on-device voice assistants, and use data to explore questions in finance and healthcare.
-</p>
-
-<p align="center">
-  <a href="#featured-projects">Featured projects</a> ·
-  <a href="#tech-stack">Tech stack</a> ·
+<p>
+  <a href="#featured-projects"><strong>Top repositories</strong></a> ·
+  <a href="https://github.com/alihamzajamil?tab=repositories">All repositories</a> ·
   <a href="#github-activity">GitHub activity</a>
 </p>
 
-## Featured projects
+<p aria-label="Tech stack">
+  <kbd>Python</kbd> <kbd>TypeScript</kbd> <kbd>React</kbd> <kbd>FastAPI</kbd> <kbd>LangGraph</kbd> <kbd>PostgreSQL</kbd> <kbd>Jupyter</kbd>
+</p>
+
+### About me
+
+- I build AI agents with human review and voice assistants that run on-device.
+- I use data analysis and natural language processing to study financial markets and patient feedback.
+
+### Featured projects
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <strong><a href="https://github.com/alihamzajamil/AI_Voice_Agent">AI Voice Agent</a></strong>
-      <p>An on-device voice assistant for Intel Macs that transcribes speech with whisper.cpp and runs Qwen chat with llama.cpp.</p>
+      <a href="https://github.com/alihamzajamil/AI_Voice_Agent">
+        <strong>AI Voice Agent</strong><br>
+        <img src="assets/projects/ai-voice-agent.png" width="410" alt="Voice assistant listening with a live transcript">
+      </a>
+      <p>An on-device voice assistant for Intel Macs with whisper.cpp transcription and Qwen chat via llama.cpp.</p>
     </td>
     <td width="50%" valign="top">
-      <strong><a href="https://github.com/alihamzajamil/AI-Sales-Intelligence-Agent---ProspectAI">ProspectAI</a></strong>
+      <a href="https://github.com/alihamzajamil/AI-Sales-Intelligence-Agent---ProspectAI">
+        <strong>ProspectAI</strong><br>
+        <img src="assets/projects/prospectai.png" width="410" alt="ProspectAI screen showing lead scoring evaluation and a confusion matrix">
+      </a>
       <p>An AI sales research workflow with lead scoring, draft outreach, and human review.</p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <strong><a href="https://github.com/alihamzajamil/marketlens-sp500">MarketLens</a></strong>
-      <p>A research project exploring historical S&amp;P 500 performance, economic indicators, and investment strategies.</p>
+      <a href="https://github.com/alihamzajamil/marketlens-sp500">
+        <strong>MarketLens</strong><br>
+        <img src="assets/projects/marketlens.png" width="410" alt="MarketLens dashboard charting the historical growth of an S&amp;P 500 investment">
+      </a>
+      <p>A research dashboard for historical S&amp;P 500 returns, economic indicators, and investment strategies.</p>
     </td>
     <td width="50%" valign="top">
-      <strong><a href="https://github.com/alihamzajamil/NHS-Patient-Feedback-NLP">NHS Patient Feedback NLP</a></strong>
+      <a href="https://github.com/alihamzajamil/NHS-Patient-Feedback-NLP">
+        <strong>NHS Patient Feedback NLP</strong><br>
+        <img src="assets/projects/nhs-patient-feedback.png" width="410" alt="Project chart showing the distribution of patient feedback criticality scores">
+      </a>
       <p>Notebook-based work on classifying free-text feedback from the NHS England Friends and Family Test.</p>
     </td>
   </tr>
 </table>
 
-[Browse all repositories](https://github.com/alihamzajamil?tab=repositories)
-
-## Tech stack
-
-| Area | Tools |
-| --- | --- |
-| AI and speech | <kbd>Python</kbd> <kbd>LangGraph</kbd> <kbd>whisper.cpp</kbd> <kbd>llama.cpp</kbd> |
-| Application development | <kbd>TypeScript</kbd> <kbd>React</kbd> <kbd>FastAPI</kbd> <kbd>PostgreSQL</kbd> |
-| Data analysis | <kbd>Jupyter</kbd> <kbd>Python</kbd> |
-
-## GitHub activity
+### GitHub activity
 
 <p>
   <img src="assets/activity.png" alt="2026 activity snapshot showing 20 GitHub contributions across 10 active days from January 1 to December 11" width="840">
 </p>
-
-The live contribution calendar is below this README on the profile.
