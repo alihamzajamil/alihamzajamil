@@ -9,7 +9,13 @@
 </p>
 
 <p aria-label="Tech stack">
-  <kbd>Python</kbd> <kbd>TypeScript</kbd> <kbd>React</kbd> <kbd>FastAPI</kbd> <kbd>LangGraph</kbd> <kbd>PostgreSQL</kbd> <kbd>Jupyter</kbd>
+  <img src="assets/stack/python.svg" alt="Python" height="24">
+  <img src="assets/stack/typescript.svg" alt="TypeScript" height="24">
+  <img src="assets/stack/react.svg" alt="React" height="24">
+  <img src="assets/stack/fastapi.svg" alt="FastAPI" height="24">
+  <img src="assets/stack/langgraph.svg" alt="LangGraph" height="24">
+  <img src="assets/stack/postgresql.svg" alt="PostgreSQL" height="24">
+  <img src="assets/stack/jupyter.svg" alt="Jupyter" height="24">
 </p>
 
 ### About me
